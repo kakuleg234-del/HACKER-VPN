@@ -1,5 +1,5 @@
-ReXon="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">HACresourcesstring>
+    <string name="app_name">HACKER-VPN</string>
     <string name="sc_ping">Ping all</string>
 </resources>
